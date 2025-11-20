@@ -1,0 +1,21 @@
+body{
+    background-color: #40403f;
+}
+img{
+    height: 50px;
+    width: 50px;
+}
+table{
+    border: 2px solid black;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    background-color: #121212;
+}
+th{
+    color: yellow;
+    padding: 10px;
+}
+h1,h2{
+    text-align: center;
+} 
